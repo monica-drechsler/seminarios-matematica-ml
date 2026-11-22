@@ -100,10 +100,6 @@ Nesta palestra iremos finalizar o tópico com garantias de convergência de veto
 
 <a href="https://meet.google.com/dyn-mmvy-zac" class="meeting-link" target="_blank">Acessar Videochamada</a>
 
-
----
-
-
 ---
 
 
