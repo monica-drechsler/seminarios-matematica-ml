@@ -93,7 +93,7 @@ Acompanhe nossa agenda de apresentações e discussões, da mais recente a mais 
 
 **Palestrante:** Prof. Dr. Marcos Alexandrino
 
-**Data:** 22 de novembro de 2026 às 17:00  
+**Data:** 30 de novembro de 2026 às 17:00  
 
 **Resumo:**  
 Nesta palestra iremos finalizar o tópico com garantias de convergência de vetores "tipo gradiente" e abordar técnicas recentes de Otimização. Motivados pelo algoritmo do gradiente descendente, vamos propor pequenas alterações que flexibilizam o algoritmo e ainda sim permitirão garantir convergência do algoritmo em condições naturais (tanto para Machine Learning quanto para análise).
