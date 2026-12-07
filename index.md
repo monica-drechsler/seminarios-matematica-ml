@@ -97,7 +97,7 @@ Acompanhe nossa agenda de apresentações e discussões, da mais recente a mais 
 **Resumo:**  
 Em otimização convexa com restrições, propomos uma alternativa aos métodos projetados: induzir uma geometria riemanniana diretamente sobre o conjunto viável a partir de uma parametrização suave. Retas euclidianas em coordenadas de carta tornam-se geodésicas explícitas de Levi-Civita, produzindo métodos de primeira ordem livres de projeção que preservam a viabilidade por construção — o Geodesic Gradient Descent (GGD) e sua variante acelerada. O fluxo de gradiente natural admite taxa O(1/t) sob convexidade geodésica, e as taxas euclidianas clássicas transferem-se para regiões de carta sob hipóteses intrínsecas. No ortante positivo, provamos que o levantamento quadrático é global, eliminando a restrição de tempo de saída e cobrindo minimizadores na fronteira. Experimentos no ortante, no simplex e no cone SPD comparam o método com gradiente projetado e mirror descent.
 
-Trabalho em colaboração com Victor Mattos e Amit Bhaya (COPPE/UFRJ).
+Trabalho em colaboração com Amit Bhaya (Coppe/UFRJ) e Claudio Mayrink Verdun (MIT e Havard). 
 
 <a href="https://meet.google.com/dyn-mmvy-zac" class="meeting-link" target="_blank">Acessar Videochamada</a>
 
